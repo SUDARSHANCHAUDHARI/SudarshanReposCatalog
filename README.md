@@ -33,9 +33,33 @@ The private master directory for SudarshanTechLabs repositories. Each category c
 
 See [Catalog-Audit.md](Catalog-Audit.md) for scope and exclusions.
 
+## Catalog status
+
+All 18 category catalogs are **Maintained**: they are available, unarchived, and were verified when this master catalog was created.
+
+Status terms used here are evidence-based:
+
+- **Maintained** — available, unarchived, and included in the current catalog structure
+- **Archived** — marked archived on GitHub
+- **Review needed** — unavailable, stale, or inconsistent with the master index
+
+These labels describe catalog health, not the development stage of every child project.
+
+## Standalone repositories
+
+| Repository | Purpose | Catalog treatment |
+|---|---|---|
+| [SudarshanObsidian](https://github.com/SUDARSHANCHAUDHARI/SudarshanObsidian) | Personal knowledge vault, architecture decisions, and project notes | Standalone; no umbrella catalog needed |
+
 ## Maintenance
 
-Update this repository when a category catalog is added, renamed, removed, or its indexed repository count changes. Detailed repository entries belong in the relevant category catalog.
+Update this repository when a category catalog is added, renamed, removed, archived, or its indexed repository count changes. Detailed repository entries and child-project status belong in the relevant category catalog.
+
+Before updating coverage:
+
+1. Verify the category catalog links and GitHub archive state.
+2. Recalculate the indexed repository total from the category counts.
+3. Update both `README.md` and `Catalog-Audit.md` in the same pull request.
 
 ## License
 
