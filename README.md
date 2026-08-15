@@ -7,9 +7,10 @@ The private master directory for SudarshanTechLabs repositories. Each category c
 | Category | Catalog | Indexed repositories |
 |---|---|---:|
 | AI Dashboards | [AIDashboardsCatalog](https://github.com/SUDARSHANCHAUDHARI/AIDashboardsCatalog) | 2 |
-| AI Projects | [AIProjectsCatalog](https://github.com/SUDARSHANCHAUDHARI/AIProjectsCatalog) | 79 |
+| AI Projects | [AIProjectsCatalog](https://github.com/SUDARSHANCHAUDHARI/AIProjectsCatalog) | 80 |
 | Android Apps | [AndroidAppsCatalog](https://github.com/SUDARSHANCHAUDHARI/AndroidAppsCatalog) | 21 |
 | CLI Projects | [CLIProjectsCatalog](https://github.com/SUDARSHANCHAUDHARI/CLIProjectsCatalog) | 8 |
+| Chrome Extensions | [ChromeExtensionsCatalog](https://github.com/SUDARSHANCHAUDHARI/ChromeExtensionsCatalog) | 29 |
 | Configuration | [ConfigCatalog](https://github.com/SUDARSHANCHAUDHARI/ConfigCatalog) | 3 |
 | Cybersecurity | [CyberSecurityCatalog](https://github.com/SUDARSHANCHAUDHARI/CyberSecurityCatalog) | 21 |
 | Android-to-Web Apps | [FromAndroidToWebAppsCatalog](https://github.com/SUDARSHANCHAUDHARI/FromAndroidToWebAppsCatalog) | 18 |
@@ -27,15 +28,15 @@ The private master directory for SudarshanTechLabs repositories. Each category c
 
 ## Coverage
 
-- 18 private category catalogs
-- 337 indexed child repositories
+- 19 private category catalogs
+- 367 indexed child repositories
 - One master entry point without duplicating child repository inventories
 
 See [Catalog-Audit.md](Catalog-Audit.md) for scope and exclusions.
 
 ## Catalog status
 
-All 18 category catalogs are **Maintained**: they are available, unarchived, and were verified when this master catalog was created.
+All 19 category catalogs are **Maintained**: they are available, unarchived, and were verified during the latest catalog update.
 
 Status terms used here are evidence-based:
 
