@@ -16,7 +16,7 @@ The private master directory for SudarshanTechLabs repositories. Each category c
 | Android-to-Web Apps | [FromAndroidToWebAppsCatalog](https://github.com/SUDARSHANCHAUDHARI/FromAndroidToWebAppsCatalog) | 19 |
 | macOS Projects | [MacOSProjectsCatalog](https://github.com/SUDARSHANCHAUDHARI/MacOSProjectsCatalog) | 9 |
 | Plugins | [PluginsCatalog](https://github.com/SUDARSHANCHAUDHARI/PluginsCatalog) | 8 |
-| Practice Projects | [PracticeCatalog](https://github.com/SUDARSHANCHAUDHARI/PracticeCatalog) | 8 |
+| Practice Projects | [PracticeCatalog](https://github.com/SUDARSHANCHAUDHARI/PracticeCatalog) | 7 |
 | Privacy Policies | [PrivacyPoliciesCatalog](https://github.com/SUDARSHANCHAUDHARI/PrivacyPoliciesCatalog) | 39 |
 | Python Projects | [PythonProjectsCatalog](https://github.com/SUDARSHANCHAUDHARI/PythonProjectsCatalog) | 35 |
 | QA Projects | [QAProjectsCatalog](https://github.com/SUDARSHANCHAUDHARI/QAProjectsCatalog) | 13 |
@@ -32,7 +32,7 @@ The private master directory for SudarshanTechLabs repositories. Each category c
 ## Coverage
 
 - 22 private category catalogs
-- 509 indexed child repositories
+- 508 indexed child repositories
 - One master entry point without duplicating child repository inventories
 
 See [Catalog-Audit.md](Catalog-Audit.md) for scope and exclusions.
