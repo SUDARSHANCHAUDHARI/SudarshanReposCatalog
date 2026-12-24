@@ -7,14 +7,14 @@ The private master directory for SudarshanTechLabs repositories. Each category c
 | Category | Catalog | Indexed repositories |
 |---|---|---:|
 | AI Dashboards | [AIDashboardsCatalog](https://github.com/SUDARSHANCHAUDHARI/AIDashboardsCatalog) | 4 |
-| AI Projects | [AIProjectsCatalog](https://github.com/SUDARSHANCHAUDHARI/AIProjectsCatalog) | 99 |
+| AI Projects | [AIProjectsCatalog](https://github.com/SUDARSHANCHAUDHARI/AIProjectsCatalog) | 100 |
 | Android Apps | [AndroidAppsCatalog](https://github.com/SUDARSHANCHAUDHARI/AndroidAppsCatalog) | 22 |
 | CLI Projects | [CLIProjectsCatalog](https://github.com/SUDARSHANCHAUDHARI/CLIProjectsCatalog) | 11 |
 | Chrome Extensions | [ChromeExtensionsCatalog](https://github.com/SUDARSHANCHAUDHARI/ChromeExtensionsCatalog) | 31 |
 | Configuration | [ConfigCatalog](https://github.com/SUDARSHANCHAUDHARI/ConfigCatalog) | 7 |
 | Cybersecurity | [CyberSecurityCatalog](https://github.com/SUDARSHANCHAUDHARI/CyberSecurityCatalog) | 23 |
 | Android-to-Web Apps | [FromAndroidToWebAppsCatalog](https://github.com/SUDARSHANCHAUDHARI/FromAndroidToWebAppsCatalog) | 19 |
-| macOS Projects | [MacOSProjectsCatalog](https://github.com/SUDARSHANCHAUDHARI/MacOSProjectsCatalog) | 9 |
+| macOS Projects | [MacOSProjectsCatalog](https://github.com/SUDARSHANCHAUDHARI/MacOSProjectsCatalog) | 11 |
 | Plugins | [PluginsCatalog](https://github.com/SUDARSHANCHAUDHARI/PluginsCatalog) | 8 |
 | Practice Projects | [PracticeCatalog](https://github.com/SUDARSHANCHAUDHARI/PracticeCatalog) | 7 |
 | Privacy Policies | [PrivacyPoliciesCatalog](https://github.com/SUDARSHANCHAUDHARI/PrivacyPoliciesCatalog) | 39 |
@@ -25,14 +25,14 @@ The private master directory for SudarshanTechLabs repositories. Each category c
 | Signage Projects | [SignageProjectsCatalog](https://github.com/SUDARSHANCHAUDHARI/SignageProjectsCatalog) | 8 |
 | Three.js | [ThreeJSCatalog](https://github.com/SUDARSHANCHAUDHARI/ThreeJSCatalog) | 35 |
 | Tools | [ToolsCatalog](https://github.com/SUDARSHANCHAUDHARI/ToolsCatalog) | 53 |
-| Web App Games | [WebAppGameCatalog](https://github.com/SUDARSHANCHAUDHARI/WebAppGameCatalog) | 6 |
-| Web Apps | [WebAppsProjectsCatalog](https://github.com/SUDARSHANCHAUDHARI/WebAppsProjectsCatalog) | 46 |
+| Web App Games | [WebAppGameCatalog](https://github.com/SUDARSHANCHAUDHARI/WebAppGameCatalog) | 7 |
+| Web Apps | [WebAppsProjectsCatalog](https://github.com/SUDARSHANCHAUDHARI/WebAppsProjectsCatalog) | 47 |
 | iOS Projects | [iOSProjectsCatalog](https://github.com/SUDARSHANCHAUDHARI/iOSProjectsCatalog) | 18 |
 
 ## Coverage
 
 - 22 private category catalogs
-- 508 indexed child repositories
+- 513 indexed child repositories
 - One master entry point without duplicating child repository inventories
 
 See [Catalog-Audit.md](Catalog-Audit.md) for scope and exclusions.
