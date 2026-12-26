@@ -1,6 +1,8 @@
 # SudarshanTechLabs Repository Catalog
 
-The private master directory for SudarshanTechLabs repositories. Each category catalog links to its independently maintained repositories and records category-specific audit notes.
+The master directory for SudarshanTechLabs repositories. Each category catalog links to its independently maintained repositories and records category-specific audit notes.
+
+Some of the listed repositories are private. Their links open only for the owner. Other visitors see GitHub's "404" page.
 
 ## Catalogs
 
@@ -31,7 +33,7 @@ The private master directory for SudarshanTechLabs repositories. Each category c
 
 ## Coverage
 
-- 22 private category catalogs
+- 22 category catalogs
 - 513 indexed child repositories
 - One master entry point without duplicating child repository inventories
 
